@@ -1,0 +1,2 @@
+[console_scripts]
+thermal_camera_publisher = thermal_camera.thermal_camera_publisher:main

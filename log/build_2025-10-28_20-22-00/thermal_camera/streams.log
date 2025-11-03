@@ -1,0 +1,27 @@
+[0.308s] Invoking command in '/home/turin/ros2_ws/src/thermal_camera': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/turin/ros2_ws/build/thermal_camera/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/turin/ros2_ws/install/thermal_camera/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/thermal_camera build --build-base /home/turin/ros2_ws/build/thermal_camera/build install --record /home/turin/ros2_ws/build/thermal_camera/install.log --single-version-externally-managed install_data
+[0.401s] running egg_info
+[0.407s] writing ../../build/thermal_camera/thermal_camera.egg-info/PKG-INFO
+[0.407s] writing dependency_links to ../../build/thermal_camera/thermal_camera.egg-info/dependency_links.txt
+[0.407s] writing entry points to ../../build/thermal_camera/thermal_camera.egg-info/entry_points.txt
+[0.407s] writing requirements to ../../build/thermal_camera/thermal_camera.egg-info/requires.txt
+[0.407s] writing top-level names to ../../build/thermal_camera/thermal_camera.egg-info/top_level.txt
+[0.419s] reading manifest file '../../build/thermal_camera/thermal_camera.egg-info/SOURCES.txt'
+[0.420s] writing manifest file '../../build/thermal_camera/thermal_camera.egg-info/SOURCES.txt'
+[0.420s] running build
+[0.420s] running build_py
+[0.420s] running install
+[0.423s] running install_lib
+[0.429s] byte-compiling /home/turin/ros2_ws/install/thermal_camera/lib/python3.12/site-packages/thermal_camera/opencv-capture.py to opencv-capture.cpython-312.pyc
+[0.429s]   File "/home/turin/ros2_ws/install/thermal_camera/lib/python3.12/site-packages/thermal_camera/opencv-capture.py", line 10
+[0.429s]     print "ERROR python-opencv must be installed"
+[0.429s]     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0.429s] SyntaxError: Missing parentheses in call to 'print'. Did you mean print(...)?
+[0.429s] 
+[0.429s] running install_data
+[0.429s] running install_egg_info
+[0.435s] removing '/home/turin/ros2_ws/install/thermal_camera/lib/python3.12/site-packages/thermal_camera-0.0.0-py3.12.egg-info' (and everything under it)
+[0.435s] Copying ../../build/thermal_camera/thermal_camera.egg-info to /home/turin/ros2_ws/install/thermal_camera/lib/python3.12/site-packages/thermal_camera-0.0.0-py3.12.egg-info
+[0.436s] running install_scripts
+[0.479s] Installing thermal_camera_publisher script to /home/turin/ros2_ws/install/thermal_camera/lib/thermal_camera
+[0.479s] writing list of installed files to '/home/turin/ros2_ws/build/thermal_camera/install.log'
+[0.491s] Invoked command in '/home/turin/ros2_ws/src/thermal_camera' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/turin/ros2_ws/build/thermal_camera/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/turin/ros2_ws/install/thermal_camera/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/thermal_camera build --build-base /home/turin/ros2_ws/build/thermal_camera/build install --record /home/turin/ros2_ws/build/thermal_camera/install.log --single-version-externally-managed install_data

@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/bag_recorder/bag_recorder.egg-info
+writing ../../build/bag_recorder/bag_recorder.egg-info/PKG-INFO
+writing dependency_links to ../../build/bag_recorder/bag_recorder.egg-info/dependency_links.txt
+writing entry points to ../../build/bag_recorder/bag_recorder.egg-info/entry_points.txt
+writing requirements to ../../build/bag_recorder/bag_recorder.egg-info/requires.txt
+writing top-level names to ../../build/bag_recorder/bag_recorder.egg-info/top_level.txt
+writing manifest file '../../build/bag_recorder/bag_recorder.egg-info/SOURCES.txt'
+reading manifest file '../../build/bag_recorder/bag_recorder.egg-info/SOURCES.txt'
+writing manifest file '../../build/bag_recorder/bag_recorder.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/turin/ros2_ws/build/bag_recorder/build
+creating /home/turin/ros2_ws/build/bag_recorder/build/lib
+creating /home/turin/ros2_ws/build/bag_recorder/build/lib/bag_recorder
+copying bag_recorder/__init__.py -> /home/turin/ros2_ws/build/bag_recorder/build/lib/bag_recorder
+copying bag_recorder/record_all_topics.py -> /home/turin/ros2_ws/build/bag_recorder/build/lib/bag_recorder
+running install
+running install_lib
+creating /home/turin/ros2_ws/install/bag_recorder/lib/python3.12/site-packages/bag_recorder
+copying /home/turin/ros2_ws/build/bag_recorder/build/lib/bag_recorder/__init__.py -> /home/turin/ros2_ws/install/bag_recorder/lib/python3.12/site-packages/bag_recorder
+copying /home/turin/ros2_ws/build/bag_recorder/build/lib/bag_recorder/record_all_topics.py -> /home/turin/ros2_ws/install/bag_recorder/lib/python3.12/site-packages/bag_recorder
+byte-compiling /home/turin/ros2_ws/install/bag_recorder/lib/python3.12/site-packages/bag_recorder/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/turin/ros2_ws/install/bag_recorder/lib/python3.12/site-packages/bag_recorder/record_all_topics.py to record_all_topics.cpython-312.pyc
+running install_data
+creating /home/turin/ros2_ws/install/bag_recorder/share/ament_index
+creating /home/turin/ros2_ws/install/bag_recorder/share/ament_index/resource_index
+creating /home/turin/ros2_ws/install/bag_recorder/share/ament_index/resource_index/packages
+copying resource/bag_recorder -> /home/turin/ros2_ws/install/bag_recorder/share/ament_index/resource_index/packages
+copying package.xml -> /home/turin/ros2_ws/install/bag_recorder/share/bag_recorder
+running install_egg_info
+Copying ../../build/bag_recorder/bag_recorder.egg-info to /home/turin/ros2_ws/install/bag_recorder/lib/python3.12/site-packages/bag_recorder-0.0.1-py3.12.egg-info
+running install_scripts
+Installing record_all script to /home/turin/ros2_ws/install/bag_recorder/lib/bag_recorder
+writing list of installed files to '/home/turin/ros2_ws/build/bag_recorder/install.log'

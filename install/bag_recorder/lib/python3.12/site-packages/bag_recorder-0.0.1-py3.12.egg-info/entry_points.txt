@@ -1,0 +1,2 @@
+[console_scripts]
+record_all = bag_recorder.record_all_topics:main

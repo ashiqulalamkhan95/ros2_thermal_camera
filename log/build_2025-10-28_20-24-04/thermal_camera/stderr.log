@@ -1,0 +1,5 @@
+  File "/home/turin/ros2_ws/install/thermal_camera/lib/python3.12/site-packages/thermal_camera/opencv-capture.py", line 22
+    print "Testing for presense of camera #{0}...".format(i)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: Missing parentheses in call to 'print'. Did you mean print(...)?
+

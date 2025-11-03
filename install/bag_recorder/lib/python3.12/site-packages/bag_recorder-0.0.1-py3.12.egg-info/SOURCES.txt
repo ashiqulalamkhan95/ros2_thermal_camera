@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+../../build/bag_recorder/bag_recorder.egg-info/PKG-INFO
+../../build/bag_recorder/bag_recorder.egg-info/SOURCES.txt
+../../build/bag_recorder/bag_recorder.egg-info/dependency_links.txt
+../../build/bag_recorder/bag_recorder.egg-info/entry_points.txt
+../../build/bag_recorder/bag_recorder.egg-info/requires.txt
+../../build/bag_recorder/bag_recorder.egg-info/top_level.txt
+../../build/bag_recorder/bag_recorder.egg-info/zip-safe
+bag_recorder/__init__.py
+bag_recorder/record_all_topics.py
+resource/bag_recorder

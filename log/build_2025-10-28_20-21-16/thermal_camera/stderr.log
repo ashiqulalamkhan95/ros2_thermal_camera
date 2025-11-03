@@ -1,0 +1,5 @@
+  File "/home/turin/ros2_ws/install/thermal_camera/lib/python3.12/site-packages/thermal_camera/opencv-capture.py", line 10
+    print "ERROR python-opencv must be installed"
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: Missing parentheses in call to 'print'. Did you mean print(...)?
+
